@@ -1,5 +1,5 @@
 * Traduções para jogos de Computador (Windows)
-No momento 2 jogos de 7 traduzidos foram inseridos nesta página.
+No momento 3 jogos de 9 traduzidos foram inseridos nesta página.
 
 __________________________________________________________________________________________
 
@@ -17,7 +17,7 @@ ZDoom é um port do jogo Doom, lançado pela id Software em 1993. O objetivo do 
 
 
 ** História
-Essa tradução foi lançada em 12 de julho de 2012 e incorporada no ZDoom 2.7.0 em 8 de junho de 2013. Mesmo não estando completa, na wiki do [[ZDoom|http://zdoom.org/wiki/LANGUAGE]] eles indicam suporte completo em Português Brasileiro.
+Essa tradução foi lançada em 12 de julho de 2012 e incorporada no ZDoom 2.7.0 em 8 de junho de 2013. Mesmo não estando completa, na wiki do [[ZDoom|http://zdoom.org/wiki/LANGUAGE]] eles indicam suporte parcial em Português Brasileiro.
 
 ** Características do jogo
 **** DOOM e DOOM II:
@@ -56,3 +56,30 @@ Percebi um erro que ocorre ao jogar no Windows 3.11 (Divide by zero/Stack Overfl
 
 ** Download
 [[http://ab-gamesinc-br.blogspot.com/p/jumpstar.html]]
+
+__________________________________________________________________________________________________
+
+|[[http://www.old-games.ru/games/pc/militato/militato_cover.jpg]]
+|Militato
+|Desnvolvedor: Multi Space
+|Distribuidor: Multi Space
+|1999
+|Gênero: Tiro/Arcade
+|Jogadores:1
+|Tradução lançada em: ??
+|Andamento geral: 25%
+
+** História
+Tive problemas para traduzir uma das telas de ajuda que permanece sem tradução, se conseguir traduzir me avise. Um jogo que me cativou para traduzir por ser simples e diferente.
+
+** Características do jogo
+Já imaginou se a raça dominante fossem batatas? Ou então, se nós fôssemos batatas? Esse jogo mostra uma realidade alternativa na qual as batatas correm com armas nas mais variadas situações! Seja uma dessas batatas neste mundo no qual o que importa é a sua sobrevivência, não importa quantas batatas você precise aniquilar, em cada um dos 10 níveis.
+
+Guerras mundiais, velho oeste e máfia são apenas alguns dos cenários desse jogo "diferente".
+
+Suporta jogo multiplayer
+** Miscelânea
+Esse jogo foi um tanto estranho de se jogar por ter movimentação ruim e ser curto, mas a dificuldade com a velocidade do jogo faz com que os níveis sejam mais difíceis para terminar.
+
+** Download
+[[http://ab-gamesinc-br.blogspot.com/p/pc-militato.html]]
