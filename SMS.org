@@ -1,0 +1,41 @@
+NOTA: Muita informação sobre o total de jogos pode (e está) errado, então não me matem por esse erro :)
+Irei editar assim que possivel.
+
+Espero poder trazer uma página mais completa que a da Wikipedia mas fique com o link se ainda não conhece o Master System: [[https://pt.wikipedia.org/wiki/Sega_Master_System]]
+
+Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que não foram traduzidos ainda para o Master System.
+Após ter tido problemas para escolher parceiros para fazê-lo, farei isso sozinho, juntamente com a coleção do Colecovision
+
+Dos 341 jogos, 0 estão em projeto por mim, 4 já foram traduzidos por mim e 55 foram traduzidos por outras pessoas.
+9 jogos foram lançados pela Tec Toy em português,e não precisam de tradução.
+Dos traduzidos por mim, n já estão nessa página.
+
+|Capa
+|Nome
+|Desenvolvedor:
+|Distribuidor:
+|Ano:
+|Gênero:
+|Jogadores:
+|Tradução lançada em:
+|Andamento da tradução:
+
+** História
+** Carracterísticas do jogo
+** Miscelânea
+** Download
+
+Ignore este setor da página que contém um padrão para poder adicionar informações mais rápido aqui
+|Capa
+|Nome
+|Desenvolvedor:
+|Distribuidor:
+|Ano:
+|Gênero:
+|Jogadores:
+|Tradução lançada em:
+|Andamento da tradução:
+** História
+** Carracterísticas do jogo
+** Miscelânea
+** Download
