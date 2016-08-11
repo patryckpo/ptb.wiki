@@ -1,5 +1,6 @@
-NOTA: Muita informação sobre o total de jogos pode (e está) errado, então não me matem por esse erro :)
+NOTA: Muita informação sobre o total de jogos pode estar (e está) errado, então não me matem por esse erro :)
 Irei editar assim que possivel.
+NOTA2: Apesar do link abaixo ser da Wikipedia, entre no site [[http://www.smspower.org]] que contém informações mais detalhadas sobre o console.
 
 Espero poder trazer uma página mais completa que a da Wikipedia mas fique com o link se ainda não conhece o Master System: [[https://pt.wikipedia.org/wiki/Sega_Master_System]]
 
@@ -8,22 +9,35 @@ Após ter tido problemas para escolher parceiros para fazê-lo, farei isso sozin
 
 Dos 341 jogos, 0 estão em projeto por mim, 4 já foram traduzidos por mim e 55 foram traduzidos por outras pessoas.
 9 jogos foram lançados pela Tec Toy em português,e não precisam de tradução.
-Dos traduzidos por mim, n já estão nessa página.
+Dos traduzidos por mim, 1 já estão nessa página.
 
-|Capa
-|Nome
-|Desenvolvedor:
-|Distribuidor:
-|Ano:
-|Gênero:
-|Jogadores:
-|Tradução lançada em:
-|Andamento da tradução:
+(Informações retiradas do site SMS Power!)
+
+|[[http://www.smspower.org/uploads/Logos/AlteredBeast-SMS.png]]
+|Altered Beast
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA, Tec Toy
+|Ano: 1988
+|Gênero: Luta/Beat 'Em Up
+|Jogadores: 1
+|Tradução lançada em: 18/12/2015
+|Andamento da tradução: 90%
 
 ** História
+Este foi um dos primeiros jogos que joguei num PC, na época era a versão CGA, mas já havia me encantado com a diversidade do cenário e ação rápida e fluída.
+
 ** Carracterísticas do jogo
-** Miscelânea
+Nesse jogo você controla um centurião que foi ressucitado por Zeus para que salve sua filha Athena. Você pode se transformar em um lobo, dragão e tigre. Esta versão do Master System tem a fase da caverna e o urso removidos provavelmente por falta de espaço no cartucho na época.
+RISE FROM YOUR GRAVE!
+
+** Screenshots
+[[http://4.bp.blogspot.com/-haGon2iRNy8/Vm8eGE1k-tI/AAAAAAAAAqY/r8Uj26JjPtA/s1600/Altered%2BBeast%2B%2528UE%2529-01.png]]
+[[http://4.bp.blogspot.com/-sMOF9_UhFJI/VnFOa5_BdiI/AAAAAAAAArI/EptIYRBPv-k/s1600/Altered%2BBeast%2B%2528UE%2529-05.png]]
+[[http://2.bp.blogspot.com/-t4WQZ9OQcqs/VnFNpZLJIBI/AAAAAAAAAq8/2At0xzeInbY/s1600/Altered%2BBeast%2B%2528UE%2529-02.png]]
+[[http://4.bp.blogspot.com/-TEFDJT4JU6E/Vm8eGZBbfyI/AAAAAAAAAqc/_pgfmeDYkYA/s1600/Altered%2BBeast%2B%2528UE%2529-04.png]]
+
 ** Download
+[[https://github.com/patryckpo/ptb/blob/master/SMS/Altered%20Beast%20(UE)%20(T%2BPor-Patryck_1.01).ips]]
 
 Ignore este setor da página que contém um padrão para poder adicionar informações mais rápido aqui
 |Capa
