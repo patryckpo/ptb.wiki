@@ -1,0 +1,48 @@
+NOTA: Muita informação sobre o total de jogos pode estar (e está) errado, então não me matem por esse erro :) Irei editar assim que possivel.
+
+NOTA2: Entre no site [[http://www.smspower.org]] que contém informações mais detalhadas sobre o console.
+
+Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que não foram traduzidos ainda para o Master System. Após ter tido problemas para escolher parceiros para fazê-lo, farei isso sozinho, juntamente com a coleção do Colecovision
+
+Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
+
+Dos 99 jogos, 0 estão em projeto por mim, 5 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Dos traduzidos por mim, 1 já estão nessa página; Dos traduzidos por outras pessoas, 1 já estão nessa página.
+
+(Informações retiradas do site SMS Power! e do PO.B.R.E.)
+
+|[[http://www.smspower.org/uploads/Logos/HangOnII-SG.png]]
+|Hang-On II
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Corrida
+|Jogadores: 1
+|Tradução lançada em: 22/07/2011
+|Tradução lançada por: Fridilipi
+|Andamento da tradução: 100%
+** História (Retirado do PO.B.R.E.)
+Uma boa tradução. Os poucos textos do jogo estão traduzidos e acentuados, e todos os gráficos foram editados.
+** Carracterísticas do jogo
+Esse jogo é um jogo de corrida de moto, no qual você compete em 4 pistas com cenário diferente.
+** Miscelânea
+Hang-On II foi lançado antes do Hang-On para o Master System.
+** Download
+[[http://romhackers.org/modules/PDdownloads/singlefile.php?cid=70&lid=933]]
+
+|[[http://www.smspower.org/uploads/Logos/LodeRunner-SG.png]]
+|Lode Runner
+|Desenvolvedor: Compile
+|Distribuidor: SEGA
+|Ano: 1984
+|Gênero: Puzzle
+|Jogadores: 1
+|Tradução lançada em: 31/01/2016
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 80%
+** Miscelânea
+NOTA: Partes do modo de edição de níveis (ele inteiro realmente) não foi traduzido. Se alguém puder confirmar se funciona normalmente como devia eu agradeço, assim posso traduzir.
+** Carracterísticas do jogo
+Use sua inteligência para enganar os guardas que te perseguem nível após nível enquanto você continua em sua busca por ouro. Utilize de estratégia rápida para criar novos caminhos em 80 níveis cheios de ouro.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Loderunner%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
