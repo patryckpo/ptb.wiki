@@ -6,9 +6,27 @@ Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que
 
 Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
 
-Dos 99 jogos, 0 estão em projeto por mim, 7 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Dos 99 jogos, 0 estão em projeto por mim, 8 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
 
 (Informações retiradas do site SMS Power! e do PO.B.R.E.)
+
+
+|[[http://www.smspower.org/uploads/Logos/Borderline-SG.png]]
+|Borderline
+|Desenvolvedor: Compile
+|Distribuidor: SEGA
+|Ano: 1983
+|Gênero: Tiro/Tanque
+|Jogadores: 1
+|Tradução lançada em: 13/03/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Quando você termina de destruir a fortaleza inimiga, ao invés de "ROUND UP" aparecerá o logotipo da "SEGA" e o ano de lançamento (no caso, 1983).
+** Características do jogo
+Dirija seu jipe vermelho até as linhas inimigas para destruir os quartéis-generais destes, enquanto desvia de ataques de tanques, outros jipes inimigos, aviões e mísseis. O jogo possui 4 níveis bem similares um do outro.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Borderline%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor_Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/CongoBongo-SG.png]]
 |Congo Bongo
