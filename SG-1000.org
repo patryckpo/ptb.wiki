@@ -6,7 +6,7 @@ Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que
 
 Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
 
-Dos 99 jogos, 0 estão em projeto por mim, 8 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Dos 99 jogos, 0 estão em projeto por mim, 9 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
 
 (Informações retiradas do site SMS Power! e do PO.B.R.E.)
 
@@ -115,6 +115,22 @@ Use sua inteligência para enganar os guardas que te perseguem nível após nív
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Loderunner%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/PopFlamer-SG.png]]
+|Pop Flamer
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1983
+|Gênero: Arcade
+|Jogadores: 1
+|Tradução lançada em: 26/11/2017
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 90%
+** Miscelânea (retirado do PO.B.R.E.)
+A maioria dos textos do jogo está traduzida e acentuada. Faltam as telas entre níveis e o "GAME OVER".
+** Características do jogo
+Controle Pop Flamer, um rato com um lança-chamas, coletando balões e queimando os monstros que encontrar em cada nível, no maior estilo PAC-MAN.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pop%20Flamer%20(JE)%20(SG-1000)%20%5B!%5D%20%5BT%2BPor-Patryck_0.9%5D.IPS]]
 |[[http://www.smspower.org/uploads/Logos/SegaFlipper-SG.png]]
 |SEGA Flipper
 |Desenvolvedor: SEGA
@@ -133,7 +149,7 @@ Basicamente é um jogo de pinball genérico no qual a bolinha é injusta e ignor
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Video%20Flipper%20(SG-1000)%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/SpaceInvaders-SG.png]]
-|Sppppace Invaders
+|Space Invaders
 |Desenvolvedor: SEGA
 |Distribuidor: SEGA
 |Ano: 1985
