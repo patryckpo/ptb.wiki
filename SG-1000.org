@@ -6,7 +6,8 @@ Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que
 
 Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
 
-Dos 99 jogos, 0 estão em projeto por mim, 9 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Dos 99 jogos, 0 estão em projeto por mim, 17 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Nesta página estão 18 das 19 traduções lançadas para este sistema.
 
 (Informações retiradas do site SMS Power! e do PO.B.R.E.)
 
@@ -28,6 +29,23 @@ Dirija seu jipe vermelho até as linhas inimigas para destruir os quartéis-gene
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Borderline%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor_Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/ChampionBoxing-SG.png]]
+|Champion Boxing
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1984
+|Gênero: Simulação/Boxe
+|Jogadores: 1/2
+|Tradução lançada em: 01/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Pra quem tá afim de um joguinho hardcore de boxe (Se quiser jogar no "Nível 5", esqueça). Se quiser se divertir recomendo o "Nível 3", vale a pena para passar o tempo.
+** Características do jogo
+Use de Jabs, Ganchos e Diretos para nocautear seu oponente em 5 níveis de dificuldade, cada um deles com 8 rounds de 90 segundos. Tente vencer do campeão no nível 5 por nocaute, se conseguir será o novo campeão.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Champion%20Boxing%20(J)%20(SG-1000)%20(V1.0)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/CongoBongo-SG.png]]
 |Congo Bongo
 |Desenvolvedor: SEGA
@@ -44,6 +62,40 @@ Todos os textos foram traduzidos, mas não foram acentuados, e nenhum gráfico f
 Pule, suba, desvie e pegue o gorila que está a solta! Use de destreza para fugir dos perigos da selva como macacos, côcos que são arremessados pelo próprio gorila e até mesmo cobras!
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Congo%20Bongo%20(SG-1000)%20%5BT%2BPor-Patryck%5D.ips]]
+
+|[[http://www.smspower.org/uploads/Logos/DokiDokiPenguinLand-SG.png]]
+|Doki Doki Penguin Land
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Puzzle/Plataforma
+|Jogadores: 1/2
+|Tradução lançada em: 06/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+A durabilidade do ovo é duvidosa, tanto que, no final de cada nível você não é recompensado com um pinguim, mas sim com itens variados, indo de cruzes a bolos...
+** Características do jogo
+Você é um pinguim e deve guiar um ovo pelo labirinto, fugindo dos ursos polares e de toupeiras que querem seu ovo. Tome cuidado pois o ovo é frágil!
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Doki%20Doki%20Penguin%20Land%20(J)%20(SG-1000)%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.smspower.org/uploads/Logos/DragonWang-SG.png]]
+|Dragon Wang
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Ação/Luta
+|Jogadores: 1/2
+|Tradução lançada em: 03/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Pensei em traduzir os nomes dos chefes mas não o fiz (exemplo:WARPMAN para APELÃO, pois fica se teletransportando para as costas do personagem e dá-lhe chute na bunda!).
+** Características do jogo
+Sua amada está em perigo! Use de seu kung-fu para derrotar seus inimigos que variam de atiradores de facas até robôs (pena que você só aprendeu a chutar...)
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Dragon%20Wang%20(J)%20(SG-1000)%20(V1.0)%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/Flicky-SG.png]]
 |Flicky
@@ -78,6 +130,23 @@ Todos os textos estão traduzidos e acentuados, e todos os gráficos foram edita
 Controle Papri em sua busca de amor, ou algo assim. Em cada nível você deve impressionar Minto tentando recolher flores (10, que são diferentes em cada nível) para fazer um buquê, mas tome cuidado com os ursos, que estão com fome!
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Girl's%20Garden%20(SG-1000)%20%5BT%2BPor-Patryck%5D.ips]]
+
+|[[http://www.smspower.org/uploads/Logos/Gulkave-SG.png]]
+|Gulkave
+|Desenvolvedor: Compile
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Tiro/Nave
+|Jogadores: 1/2
+|Tradução lançada em: 04/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 95%
+** Miscelânea
+No modo secreto (para escolher a dificuldade) precisei mudar algumas coisas e o ponteiro da palavra "NORMAL" aparece duplicado quando se seleciona "DIFÍCIL", mas é apenas estético. Se tiver outro erro me avisem.
+** Carracterísticas do jogo
+Controle sua nave destruindo as 8 fortalezas do exército de Gulbas, em 30 atos que vão testar seus reflexos.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Gulkave%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/HangOnII-SG.png]]
 |Hang-On II
@@ -115,6 +184,40 @@ Use sua inteligência para enganar os guardas que te perseguem nível após nív
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Loderunner%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/Orguss-SG.png]]
+|Orguss
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1984
+|Gênero: Tiro
+|Jogadores: 1
+|Tradução lançada em: 07/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Nossa, que "jogo" curtinho. Acho que poucos terão paciência de tentar passar do nível 1. O jogo fica mais dificil conforme você avança os níveis, mas o objetivo não muda. Nem o cenário.
+** Carracterísticas do jogo
+Pilotando o robô ORGUSS sua missão é derrotar a arma de Espaço-Tempo contruída pelos inimigos do planeta TERRAM, você pode se transformar em uma nave (FLIER) para chegar mais rápido ao destino.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Orguss%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.smspower.org/uploads/Logos/Pachinko-SG.png]]
+|Pachinko
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1983
+|Gênero: Puzzle (?)
+|Jogadores: 1
+|Tradução lançada em: 02/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Apesar do objetivo do Pachinko ser "conseguir o maior número de bolas possíveis", acho que o objetivo nesse jogo (além de acertar o "jackpot") é de esgotar o número de bolas na máquina. Interessante ter cronômetro indicando quão rápido você esgotou a máquina.
+** Carracterísticas do jogo
+30 minutos ou mais de 3 horas? Tente alcançar o "jackpot" nesta máquina de Pachinko o mais rápido possível. O objetivo é encaixar suas bolas de metal acima do campo vermelho para girar o visor numérico, torcendo para que saia 7-7-7!
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pachinko%20(J)%20(SG-1000)%20(T%2BPor-Patryck).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/PopFlamer-SG.png]]
 |Pop Flamer
 |Desenvolvedor: SEGA
@@ -131,6 +234,7 @@ A maioria dos textos do jogo está traduzida e acentuada. Faltam as telas entre 
 Controle Pop Flamer, um rato com um lança-chamas, coletando balões e queimando os monstros que encontrar em cada nível, no maior estilo PAC-MAN.
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pop%20Flamer%20(JE)%20(SG-1000)%20%5B!%5D%20%5BT%2BPor-Patryck_0.9%5D.IPS]]
+
 |[[http://www.smspower.org/uploads/Logos/SegaFlipper-SG.png]]
 |SEGA Flipper
 |Desenvolvedor: SEGA
@@ -147,6 +251,23 @@ A maioria dos textos está traduzida e acentuada, e a maioria dos gráficos foi 
 Basicamente é um jogo de pinball genérico no qual a bolinha é injusta e ignora as leis da gravidade, caindo como se tivesse mais de 5KG. 
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Video%20Flipper%20(SG-1000)%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.smspower.org/uploads/Logos/SegaGalaga-SG.png]]
+|SEGA Galaga
+|Desenvolvedor: SEGA/Namco
+|Distribuidor: SEGA
+|Ano: 1983
+|Gênero: Pinball
+|Jogadores: 1/2
+|Tradução lançada em: 05/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 95%
+** Miscelânea
+Acho que o nome certo deveria ser Galaxian, pois os "CHALLENGING STAGE" não foram incluídos nesta versão, fazendo com que este seja mais parecido com o Galaxian em jogabilidade do que com o Galaga dos arcades.
+** Carracterísticas do jogo
+Sua missão é destruir os inimigos na tela, como no Space Invaders ou Galaxian.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Sega%20Galaga%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/SpaceInvaders-SG.png]]
 |Space Invaders
