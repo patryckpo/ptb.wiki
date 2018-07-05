@@ -6,8 +6,7 @@ Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que
 
 Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
 
-Dos 99 jogos, 0 estão em projeto por mim, 17 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
-Nesta página estão 18 das 19 traduções lançadas para este sistema.
+Dos 99 jogos, 0 estão em projeto por mim, 19 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
 
 (Informações retiradas do site SMS Power! e do PO.B.R.E.)
 
@@ -131,6 +130,23 @@ Controle Papri em sua busca de amor, ou algo assim. Em cada nível você deve im
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Girl's%20Garden%20(SG-1000)%20%5BT%2BPor-Patryck%5D.ips]]
 
+|[[http://www.smspower.org/uploads/Logos/GPWorld-SG.png]]
+|GP World
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Corrida
+|Jogadores: 1
+|Tradução lançada em: 10/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 90%
+** Miscelânea
+Partes da linha de chegada não foram traduzidas pois não achei o ponteiro aqui, mais tarde atualizo a tradução.
+** Características do jogo
+É um jogo de corrida, no qual você pilota um carro de F1 por 11 países (ou pistas), tentando se manter na competição ficando dentro do tempo permitido.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/GP%20World%20(J)%20(SG-1000)%20(V1.1)%20%5B!%5D%20(T%2BPor-Patryck_1.0).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/Gulkave-SG.png]]
 |Gulkave
 |Desenvolvedor: Compile
@@ -201,6 +217,23 @@ Pilotando o robô ORGUSS sua missão é derrotar a arma de Espaço-Tempo contru�
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Orguss%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/Pacar-SG.png]]
+|Pacar
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1983
+|Gênero: Tiro
+|Jogadores: 1
+|Tradução lançada em: 04/07/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Esse jogo é um clone do Pac-Man, pelo que se pode ver. Pena somente possuir dois tipos de pista para se jogar.
+** Carracterísticas do jogo
+Limpe as bolinhas da pista com seu carro enquanto desvia dos carros adversários e tenta coletar as bolinhas maiores para poder derrotá-los.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pacar%20(JE)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/Pachinko-SG.png]]
 |Pachinko
 |Desenvolvedor: SEGA
@@ -217,6 +250,23 @@ Apesar do objetivo do Pachinko ser "conseguir o maior número de bolas possívei
 30 minutos ou mais de 3 horas? Tente alcançar o "jackpot" nesta máquina de Pachinko o mais rápido possível. O objetivo é encaixar suas bolas de metal acima do campo vermelho para girar o visor numérico, torcendo para que saia 7-7-7!
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pachinko%20(J)%20(SG-1000)%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.smspower.org/uploads/Logos/PitfallII-SG.png]]
+|Pitfall II: As Cavernas Perdidas
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Plataforma
+|Jogadores: 1/2
+|Tradução lançada em: 08/04/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Esta versão é baseada na versão arcade do Sega System 1, e mesmo não sendo graficamente bonito, é talvez a melhor versão do Pitfall II em questão de conteúdo, mesmo considerando que você esteja em um labirinto subterrâneo e não faça ideia do que fazer.
+** Carracterísticas do jogo
+Jogue como Pitfall Harry nesta continuação do famoso jogo para o Atari 2600, buscando por tesouros no meio da mata (neste caso, debaixo da terra), andando de balão, pelas minas e até lutando contra um demônio!
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Pitfall%20II%20-%20The%20Lost%20Caverns%20(J)%20(SG-1000)%20(V1.0)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/PopFlamer-SG.png]]
 |Pop Flamer
