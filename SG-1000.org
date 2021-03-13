@@ -6,10 +6,47 @@ Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que
 
 Nesta seção estão os jogos para o SG-1000/SC-3000/Multivision/Variantes tailandesas/etc.
 
-Dos 99 jogos, 0 estão em projeto por mim, 19 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Dos 99 jogos, 0 estão em projeto por mim, 25 já foram traduzidos por mim e 2 foram traduzidos por outras pessoas.
+Sim senhor! Cerca de 25% do catálogo do SG-1000 está em português!
 
 (Informações retiradas do site SMS Power! e do PO.B.R.E.)
 
+
+|[[http://www.smspower.org/uploads/Logos/007JamesBond-SG.png]]
+|007 James Bond
+|Desenvolvedor: Tsukuda Original/Parker Brothers
+|Distribuidor: Tsukuda Original
+|Ano: 1984
+|Gênero: Tiro
+|Jogadores: 1/2
+|Tradução lançada em: 31/03/2019
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Um jogo que parece ser curto, mas com tampouco controle do veículo faz ser uma missão impossível.
+** Características do jogo
+Nesse jogo você controla o famoso agente James Bond (no caso o super-carro dele) em 4 missões que são ligeiramente baseadas nos filmes da época.
+** Download
+NOTA: Há duas revisões da tradução, uma com o limite vertical levemente alterado e outra sem esse limite (mas contém um bug que permite o tiro transportar-se ao outro lado da tela, acho que não foi programado para que os tiros parassem nas bordas da tela…)
+
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/007%20James%20Bond%20(J)%20(MV)%20(V2.7)%20(T%2BPor-Patryck).ips][Versão com limite vertical]]  /// [[https://github.com/patryckpo/ptb/blob/master/SG-1000/007%20James%20Bond%20(J)%20(MV)%20(V2.7)%20(T%2BPor-Patryck_RevA).ips][Versão sem limite vertical]]
+
+|[[http://www.smspower.org/uploads/Logos/BombJack-SG.png]]
+|Bomb Jack
+|Desenvolvedor: Tehkan
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Arcade
+|Jogadores: 1/2
+|Tradução lançada em: 11/03/2019
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Este jogo possui um seletor de níveis que permite com que você pule até o nível 50.
+** Características do jogo
+Pule alto com Bomb Jack e colete todas as bombas de cada tela, enquanto desvia de múmias e outros obstáculos que estão em seu caminho. Tente coletar as bombas que estão acesas para aumentar sua pontuação ainda mais!
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Bomb%20Jack%20(JA)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/Borderline-SG.png]]
 |Borderline
@@ -28,6 +65,23 @@ Dirija seu jipe vermelho até as linhas inimigas para destruir os quartéis-gene
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Borderline%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor_Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/ChampionBaseball-SG.png]]
+|Champion Baseball
+|Desenvolvedor: SEGA
+|Distribuidor: SEGA
+|Ano: 1984
+|Gênero: Esportes
+|Jogadores: 1/2
+|Tradução lançada em: 10/01/2019
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Aparentemente os únicos times jogáveis são Chicago e Pittsburgh, apesar dos rebatedores possuírem nomes que acredito serem japoneses.
+** Características do jogo
+Tente marcar vários Homeruns neste simulador de beisebol jogando contra o CPU ou contra um amigo.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Champion%20Baseball%20(J)%20(SG-1000)%20(T%2BPor-Patryck).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/ChampionBoxing-SG.png]]
 |Champion Boxing
 |Desenvolvedor: SEGA
@@ -45,6 +99,23 @@ Use de Jabs, Ganchos e Diretos para nocautear seu oponente em 5 níveis de dific
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Champion%20Boxing%20(J)%20(SG-1000)%20(V1.0)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
+|[[http://www.smspower.org/uploads/Logos/Choplifter-SG.png]]
+|Choplifter
+|Desenvolvedor: Broderbund Software, Ltd.
+|Distribuidor: SEGA
+|Ano: 1982
+|Gênero: Tiro
+|Jogadores: 1/2
+|Tradução lançada em: 01/01/2019
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+Uma pena só possuir dois cenários de jogo, o que o torna meio repetitivo depois que se aprende como jogar, o que leva tempo.
+** Características do jogo
+Use seu helicóptero e tente resgatar o máximo de civis nesta zona de combate, em dois cenários: Japão (aparentemente na costa marítima) e EUA (terra, ou deserto, se preferir)
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Choplifter%20(J)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
+
 |[[http://www.smspower.org/uploads/Logos/CongoBongo-SG.png]]
 |Congo Bongo
 |Desenvolvedor: SEGA
@@ -59,8 +130,10 @@ Use de Jabs, Ganchos e Diretos para nocautear seu oponente em 5 níveis de dific
 Todos os textos foram traduzidos, mas não foram acentuados, e nenhum gráfico foi editado.
 ** Carracterísticas do jogo
 Pule, suba, desvie e pegue o gorila que está a solta! Use de destreza para fugir dos perigos da selva como macacos, côcos que são arremessados pelo próprio gorila e até mesmo cobras!
-** Download
-[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Congo%20Bongo%20(SG-1000)%20%5BT%2BPor-Patryck%5D.ips]]
+** Download (versão [b1] para uso na ROM de mesmo nome, o outro patch pode ser usado nas outras ROMs)
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Congo%20Bongo%20(J)%20(SG-1000)%20(V1.0)%20%5B!%5D%20(T%2BPor-Patryck_1.1).ips]]
+
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Congo%20Bongo%20(J)%20(SG-1000)%20(V1.0)%20%5Bb1%5D%20(T%2BPor-Patryck_1.1).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/DokiDokiPenguinLand-SG.png]]
 |Doki Doki Penguin Land
@@ -95,6 +168,24 @@ Pensei em traduzir os nomes dos chefes mas não o fiz (exemplo:WARPMAN para APEL
 Sua amada está em perigo! Use de seu kung-fu para derrotar seus inimigos que variam de atiradores de facas até robôs (pena que você só aprendeu a chutar...)
 ** Download
 [[https://github.com/patryckpo/ptb/blob/master/SG-1000/Dragon%20Wang%20(J)%20(SG-1000)%20(V1.0)%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.smspower.org/uploads/Logos/Drol-SG.png]]
+|Drol
+|Desenvolvedor: Aik Beng/Broderbund Software
+|Distribuidor: SEGA
+|Ano: 1985
+|Gênero: Ação
+|Jogadores: 1
+|Tradução lançada em: 27/12/2018
+|Tradução lançada por: Patryck Padilha de Oliveira
+|Andamento da tradução: 100%
+** Miscelânea
+(porquê eu sinto que estou jogando um jogo do Doraemon??)
+Um joguinho hardcore que botará seus reflexos em prova! Enfim, joguei até passar do quarto round e acredito estar totalmente traduzido.
+** Características do jogo
+Controle este robô (?) por vários níveis enquanto busca por seus amigos (??) que foram raptados e levados para dentro de um labirinto, ao que parece.
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/SG-1000/Drol%20(JA)%20(SG-1000)%20%5B!%5D%20(T%2BPor-Patryck).ips]]
 
 |[[http://www.smspower.org/uploads/Logos/Flicky-SG.png]]
 |Flicky
