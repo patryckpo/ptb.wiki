@@ -1,39 +1,7 @@
 * Traduções para jogos de Computador (Windows)
-No momento 3 jogos de 9 traduzidos foram inseridos nesta página.
+No momento 2 jogos de 8 traduzidos foram inseridos nesta página.
 
 __________________________________________________________________________________________
-
-|[[http://doomwiki.org/w/images/b/b4/ZDoom_logo.png]]
-|ZDoom
-|Desenvolvedor: Randy Heit
-|Editor: Vários
-|1998-2016
-|Gênero: Tiro em 1ª Pessoa
-|Jogadores: 1/16
-|Tradução lançada em: 12/07/2012
-|Andamento geral: 95-97%
-
-ZDoom é um port do jogo Doom, lançado pela id Software em 1993. O objetivo do jogo é limpar cada nível matando monstros que invadiram a base militar UAC.
-
-
-** História
-Essa tradução foi lançada em 12 de julho de 2012 e incorporada no ZDoom 2.7.0 em 8 de junho de 2013. Mesmo não estando completa, na wiki do [[ZDoom|http://zdoom.org/wiki/LANGUAGE]] eles indicam suporte parcial em Português Brasileiro.
-
-** Características do jogo
-**** DOOM e DOOM II:
-Você é o último sobrevivente dentro de uma base militar e sua função é acabar com a invasão de seres de outra dimensão que estão vindo para aniquilar a raça humana.
-
-Os outros jogos que ZDoom suporta (Chex Quest, Action Brawl 2, Hexen, Strife) possuem histórias diferentes.
-
-** Miscelânea
-Eu já planejava essa tradução em 2010, mas na época não tinha como upar e publicar a tradução.
-Existe uma tradução para o Frontend do ZDoom, mas não foram muitos que deram atenção, por se
-tratar de algo minimo e que muita gente não presta atenção.
-
-** Download
-Baixe da página oficial do [[ZDoom|http://zdoom.org]] (em inglês)
-
-__________________________________________________________________________________________________
 
 |[[http://web.archive.org/web/20010308175949/http://dexterity.com/jsthumb.jpg" src="http://web.archive.org/web/20010308175949/http://dexterity.com/jsthumb.jpg]]
 |JumpStar
