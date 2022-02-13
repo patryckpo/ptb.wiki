@@ -1,0 +1,72 @@
+NOTA: Muita informação sobre o total de jogos pode estar (e está) errado, então não me matem por esse erro :)
+Irei editar assim que possivel.
+
+Espero poder trazer uma página mais completa que a da Wikipedia mas fique com o link se ainda não conhece o Colecovision: [[https://pt.wikipedia.org/wiki/ColecoVision]]
+
+Esse projeto estou trazendo primeiramente ao GitHub; traduzir todos os jogos que não foram traduzidos ainda para o Colecovision.
+Após ter tido problemas para escolher parceiros para fazê-lo, farei isso sozinho, juntamente com a coleção do Master System.
+
+Dentre uma quantidade de mais de 140 jogos, 1 está em projeto por mim (apesar de já fazerem alguns meses que não mexo), 4 já foram traduzidos por mim e acredito ser o único mexendo com este console tão antigo.
+Dos traduzidos por mim, 2 já estão nessa página.
+
+(Informações retiradas do site SMS Power!)
+
+|[[http://www.colecoboxart.com/images/titres/t2010.gif]]
+|2010: The Graphic Action Game
+|Desenvolvedor: Nuvatec
+|Distribuidor: Coleco
+|Ano: 1984
+|Gênero: Puzzle
+|Jogadores: 1
+|Tradução lançada em: 27/03/2016
+|Andamento da tradução: 85% (contém texto compartilhado com BIOS)
+
+** História
+Basicamente este jogo é um simulador de reparo da nave Discovery, da NASA, no qual você deve consertar a nave a tempo de sair da órbita de Io, ou então será adeus para aquilo que chamas de “vida”. Pelo que pesquisei é levemente baseado no filme de mesmo nome.
+
+** Carracterísticas do jogo
+Não lembro de ter visto tradução para jogos de Colecovision (comentário de 2016), enfim, certas coisas foram mudadas em relação ao jogo original:
+Life Sup. agora é Escudos (Fica esteticamente melhor e o jogo dá esse sentido mesmo)
+“Motores” ficou “Motor” por erro de coloração no final da palavra.
+Comm agora é Rádio (Assim você sabe o andamento dos reparos do robô HAL)
+
+** Screenshots
+[[https://i.imgur.com/dm19yyH.png]]
+[[https://i.imgur.com/bxV8fV5.png]]
+
+** Download
+[[https://github.com/patryckpo/ptb/blob/master/COL/2010%20-%20The%20Graphic%20Action%20Game%20(1984)%20(Coleco)%20(T%2BPor-Patryck).ips]]
+
+|[[http://www.colecoboxart.com/images/titres/tantarcticad.gif]]
+|Antarctic Adventure
+|Desenvolvedor: Coleco (ou Konami?)
+|Distribuidor: Coleco/CBS
+|Ano: 1984
+|Gênero: Corrida/Plataforma
+|Jogadores: 1
+|Tradução em progresso (parada há alguns meses)
+|Andamento da tradução: 25%
+
+** História
+Controle um pinguim que está fazendo uma volta ao redor do Polo Sul, passando por 10 bases árticas. Por ser um jogo arcade, corra contra o tempo para ser  o primeiro pinguim a dar a volta no Polo Sul!
+
+** Carracterísticas do jogo
+Estou tendo problemas atualmente com a fonte do jogo, para conter tanto as letras acentuadas, como o resto das letras necessárias para a tradução.
+
+** Download ainda indisponível
+
+Ignore este setor da página que contém um padrão para poder adicionar informações mais rápido aqui
+[[http://www.colecoboxart.com/]]
+|Capa
+|Nome
+|Desenvolvedor:
+|Distribuidor:
+|Ano:
+|Gênero:
+|Jogadores:
+|Tradução lançada em:
+|Andamento da tradução:
+** História
+** Carracterísticas do jogo
+** Miscelânea
+** Download
